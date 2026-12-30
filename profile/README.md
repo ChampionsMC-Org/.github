@@ -6,9 +6,11 @@
 
 ## About Us
 
+The official ChampionsMC™ GitHub organization.
+
 ChampionsMC is a MCBE Network, join today!
 
-Become the champion of your own success.
+View the offficial CMC GitHub account: @ChampionsMC
 
-For more information, visit our
-[official website](https://championsmc.us).
+Visit our
+[official website!](https://championsmc.us).
